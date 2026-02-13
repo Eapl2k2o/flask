@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Addrecord page</title>
+    <link rel="stylesheet" href="{{url_for('static',filename='bt/bootstrap.min.css')}}">
+    <link rel="stylesheet" href="{{url_for('static',filename='myfont/css/all.min.css')}}">
+    <script src="{{url_for('static',filename='js/jquery-3.7.1.js')}}"></script>
+</head>
+<body>
+    <div class="container">
+        <div class="offset-md-3 col-md-6">
+            <form method="POST" action="/addData" autocomplete="off">
+                <h2 class="text-center text-info">Registration</h2>
+                <div class="form-group">
+                     <label>Name</label>
+                    <input type="text" class="form-control" name="name" required>
+                </div>
+                 <div class="form-group">
+                     <label>Address</label>
+                     <textarea class="form-control" name="address" required></textarea>
+                </div>
+                 <div class="form-group">
+                     <label>Contact</label>
+                    <input type="text" class="form-control" name="contact" required>
+                </div>
+                <div class="form-group">
+                     <label>Mail</label>
+                    <input type="text" class="form-control" name="mail" required>
+                </div>
+                <div class="form-group">
+                    <input type="submit" class="form-control btn btn-success mt-2" value="Submit">
+                </div>
+
+            </form>
+        </div>
+    </div>
+
+</body>
+</html>
